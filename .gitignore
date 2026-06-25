@@ -1,0 +1,23 @@
+# Ignore Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Ignore Node.js
+node_modules/
+dist/
+
+# Ignore Environment variables
+.env
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore large zip files and logs
+*.zip
+*.log
+*.sqlite3

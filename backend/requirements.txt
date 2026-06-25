@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+joblib
+pymongo
+python-jose[cryptography]
+passlib[bcrypt]
+httpx
+python-multipart
+matplotlib
+fpdf
+email-validator
